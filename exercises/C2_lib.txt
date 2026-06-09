@@ -1,0 +1,15 @@
+#include <AFMotor.h>//Biblioteca do motor shield
+#include <Ultrasonic.h>//Bibloteca do sensor ultrassônico
+
+#define trigger A2
+#define echo   A3
+#define sensor A4
+
+Ultrasonic ultrasonic(trigger, echo);
+
+
+pinMode(sensor, INPUT);
+
+
+long microsec = ultrasonic.timing();
+float distancia = ultrasonic.convert(microsec, Ultrasonic::CM);
