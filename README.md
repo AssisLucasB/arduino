@@ -37,5 +37,3 @@ LEDs (Vermelho, Amarelo e Verde) atuam como o semáforo, enquanto um Display de 
 
 ### 6. Controle Proporcional com Barra de LEDs
 Uso de um potenciômetro para controlar de forma gradual a iluminação de um módulo de Barra de LEDs, demonstrando a leitura de sinais analógicos.
-
-echo "Estrutura do repositório criada com sucesso em /$PROJECT_DIR!"
